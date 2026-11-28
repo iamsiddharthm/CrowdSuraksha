@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Local virtual environments
+venv/
+.env
+.env/
+.venv/
+env/
+virtualenv/
+
+# IDE and OS
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
+.project
+.pydevproject
+
+# Temporary / generated files
+tmp/
+temp/
+*.tmp
+*.log
+test_*.py
+test_*.mp4
+
+# Streamlit
+.streamlit/
